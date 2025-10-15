@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Appointment App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Booking Appointment</h1>
+  <form id="userForm" onsubmit="handleFormSubmit(event)">
+    <input type="text" id="username" name="username" placeholder="Enter name" required />
+    <input type="email" id="email" name="email" placeholder="Enter email" required />
+    <input type="tel" id="phone" name="phone" placeholder="Enter phone" required />
+    <button type="submit">Add User</button>
+  </form>
+
+  <ul id="userList"></ul>
+
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <!-- Your JS file -->
+  <script src="index.js"></script>
+</body>
+</html>
+
+
